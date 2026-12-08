@@ -1,20 +1,20 @@
 {
   "_meta": {
-    "next_index": 32,
+    "next_index": 40,
     "total": 128,
     "batch_size": 8,
     "cycle": 143,
-    "last_run": "2026-12-08T13:22:39+09:00",
-    "last_batch_start": 24,
+    "last_run": "2026-12-09T00:45:33+09:00",
+    "last_batch_start": 32,
     "last_batch_names": [
-      "ドラゴスライム（DQ7記念バージョン）",
-      "ドラゴメタル",
-      "エンゼルスライム",
-      "メタルエンゼル",
-      "スライムタワー",
-      "メタルブラザーズ",
-      "ゴールデントーテム",
-      "ももいろ三姉妹"
+      "チョコタワー",
+      "スライムつむり",
+      "メタルつむり",
+      "スライムコロネ",
+      "スライム（35周年）",
+      "はぐれメタル（35周年）",
+      "ホイミスライム（35周年）",
+      "キングスライム（35周年）"
     ]
   },
   "items": {
@@ -263,45 +263,45 @@
     "https://amzn.to/4tNKtET": {
       "name": "チョコタワー",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-01T11:58:44+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-09T00:44:23+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-01T11:58:44+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4tR9FKI": {
       "name": "スライムつむり",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-01T11:58:55+09:00",
+      "last_attempt_at": "2026-12-09T00:44:28+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-01T11:58:55+09:00",
+      "checked_at": "2026-12-09T00:44:28+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4sx8a3e": {
       "name": "メタルつむり",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-01T11:59:05+09:00",
+      "last_attempt_at": "2026-12-09T00:44:36+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-01T11:59:05+09:00",
+      "checked_at": "2026-12-09T00:44:36+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4elTyjx": {
       "name": "スライムコロネ",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-01T11:59:16+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-09T00:44:55+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-01T11:59:16+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4tSTA7j": {
       "name": "スライム（35周年）",
       "status": "unknown",
-      "last_attempt_at": "2026-12-01T11:59:25+09:00",
+      "last_attempt_at": "2026-12-09T00:45:04+09:00",
       "last_attempt_status": "failed"
     },
     "https://amzn.to/4vuqBs1": {
       "name": "はぐれメタル（35周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-01T11:59:35+09:00",
+      "last_attempt_at": "2026-12-09T00:45:08+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-10-31T09:59:16+09:00",
       "source": "jina_reader",
@@ -311,7 +311,7 @@
       "name": "ホイミスライム（35周年）",
       "status": "unavailable",
       "checked_at": "2026-10-01T11:30:55+09:00",
-      "last_attempt_at": "2026-12-01T11:59:51+09:00",
+      "last_attempt_at": "2026-12-09T00:45:17+09:00",
       "last_attempt_status": "failed",
       "source": "amazon_html"
     },
@@ -319,7 +319,7 @@
       "name": "キングスライム（35周年）",
       "status": "unavailable",
       "checked_at": "2026-09-15T10:27:38+09:00",
-      "last_attempt_at": "2026-12-01T12:00:04+09:00",
+      "last_attempt_at": "2026-12-09T00:45:22+09:00",
       "last_attempt_status": "failed",
       "source": "amazon_html"
     },
