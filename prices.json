@@ -1,20 +1,20 @@
 {
   "_meta": {
-    "next_index": 40,
+    "next_index": 48,
     "total": 128,
     "batch_size": 8,
     "cycle": 143,
-    "last_run": "2026-12-09T00:45:33+09:00",
-    "last_batch_start": 32,
+    "last_run": "2026-12-09T10:29:51+09:00",
+    "last_batch_start": 40,
     "last_batch_names": [
-      "チョコタワー",
-      "スライムつむり",
-      "メタルつむり",
-      "スライムコロネ",
-      "スライム（35周年）",
-      "はぐれメタル（35周年）",
-      "ホイミスライム（35周年）",
-      "キングスライム（35周年）"
+      "スライムナイト（35周年）",
+      "スライム（40周年）",
+      "はぐれメタル（40周年）",
+      "キングスライム（40周年）",
+      "リカント",
+      "リカントマムル",
+      "オーク",
+      "オークキング"
     ]
   },
   "items": {
@@ -326,15 +326,15 @@
     "https://amzn.to/4mADzAy": {
       "name": "スライムナイト（35周年）",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-02T05:47:02+09:00",
+      "last_attempt_at": "2026-12-09T10:28:36+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-02T05:47:02+09:00",
+      "checked_at": "2026-12-09T10:28:36+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/487XEbb": {
       "name": "スライム（40周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-02T05:47:13+09:00",
+      "last_attempt_at": "2026-12-09T10:28:48+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-11-21T07:46:10+09:00",
       "source": "amazon_html",
@@ -343,7 +343,7 @@
     "https://amzn.to/4sJYCTg": {
       "name": "はぐれメタル（40周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-02T05:47:24+09:00",
+      "last_attempt_at": "2026-12-09T10:28:55+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-11-21T07:46:14+09:00",
       "source": "amazon_html",
@@ -352,8 +352,8 @@
     "https://amzn.to/487XMYd": {
       "name": "キングスライム（40周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-02T05:47:28+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-09T10:29:06+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-02T05:47:28+09:00",
       "source": "jina_reader",
       "price": 2040
@@ -361,14 +361,14 @@
     "https://amzn.to/4endVNv": {
       "name": "リカント",
       "status": "unknown",
-      "last_attempt_at": "2026-12-02T05:47:36+09:00",
+      "last_attempt_at": "2026-12-09T10:29:14+09:00",
       "last_attempt_status": "failed"
     },
     "https://amzn.to/4d2RTgD": {
       "name": "リカントマムル",
       "status": "price",
-      "last_attempt_at": "2026-12-02T05:47:47+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-09T10:29:22+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-02T05:47:47+09:00",
       "source": "jina_reader",
       "price": 2040
@@ -376,7 +376,7 @@
     "https://amzn.to/4tdw8k8": {
       "name": "オーク",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-02T05:47:58+09:00",
+      "last_attempt_at": "2026-12-09T10:29:30+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-10-31T15:53:33+09:00",
       "source": "jina_reader"
@@ -384,7 +384,7 @@
     "https://amzn.to/4uNU0MP": {
       "name": "オークキング",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-02T05:48:09+09:00",
+      "last_attempt_at": "2026-12-09T10:29:41+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-10-31T15:53:43+09:00",
       "source": "jina_reader"
