@@ -1,20 +1,20 @@
 {
   "_meta": {
-    "next_index": 56,
+    "next_index": 64,
     "total": 128,
     "batch_size": 8,
     "cycle": 145,
-    "last_run": "2026-12-21T04:39:33+09:00",
-    "last_batch_start": 48,
+    "last_run": "2026-12-21T07:50:47+09:00",
+    "last_batch_start": 56,
     "last_batch_names": [
-      "アルミラージ",
-      "いたずらもぐら",
-      "キングレオ",
-      "ドラキー",
-      "メタルドラキー",
-      "ドラキーマ",
-      "ツンドラキー",
-      "ベビーサタン"
+      "ミニデーモン",
+      "おおめだま",
+      "スペクテット",
+      "バルザック",
+      "あくまのきし",
+      "しろバラのきし",
+      "あくましんかん",
+      "じごくのつかい"
     ]
   },
   "items": {
@@ -456,15 +456,15 @@
     "https://amzn.to/3OY5cXS": {
       "name": "ミニデーモン",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-18T08:30:05+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-21T07:50:10+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-18T08:30:05+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4esBbd8": {
       "name": "おおめだま",
       "status": "price",
-      "last_attempt_at": "2026-12-18T08:30:16+09:00",
+      "last_attempt_at": "2026-12-21T07:50:14+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-11-27T03:37:58+09:00",
       "source": "jina_reader",
@@ -473,14 +473,14 @@
     "https://amzn.to/3QQIYaL": {
       "name": "スペクテット",
       "status": "unknown",
-      "last_attempt_at": "2026-12-18T08:30:28+09:00",
+      "last_attempt_at": "2026-12-21T07:50:19+09:00",
       "last_attempt_status": "failed"
     },
     "https://amzn.to/4tbuGPz": {
       "name": "バルザック",
       "status": "price",
-      "last_attempt_at": "2026-12-18T08:30:38+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-21T07:50:23+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-18T08:30:38+09:00",
       "source": "jina_reader",
       "price": 7100
@@ -488,32 +488,32 @@
     "https://amzn.to/4cScwgR": {
       "name": "あくまのきし",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-18T08:30:49+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-21T07:50:28+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-18T08:30:49+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/3QKGDOF": {
       "name": "しろバラのきし",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-18T08:30:59+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-21T07:50:33+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-18T08:30:59+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4uyLPnn": {
       "name": "あくましんかん",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-18T08:31:06+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-21T07:50:38+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-18T08:31:06+09:00",
       "source": "jina_reader"
     },
     "https://amzn.to/4urI4jt": {
       "name": "じごくのつかい",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-18T08:31:16+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-21T07:50:43+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-18T08:31:16+09:00",
       "source": "jina_reader"
     },
