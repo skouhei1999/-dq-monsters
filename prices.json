@@ -1,20 +1,20 @@
 {
   "_meta": {
-    "next_index": 88,
+    "next_index": 96,
     "total": 128,
     "batch_size": 8,
     "cycle": 146,
-    "last_run": "2026-12-26T00:50:53+09:00",
-    "last_batch_start": 80,
+    "last_run": "2026-12-26T05:57:31+09:00",
+    "last_batch_start": 88,
     "last_batch_names": [
-      "さまようよろい",
-      "キラーアーマー",
-      "ピサロナイト",
-      "ゴーレム",
-      "ゴールドマン",
-      "ストーンマン",
-      "キラーマシン",
-      "タイプG"
+      "キラーマシン2",
+      "キラーマジンガ",
+      "ゴースト",
+      "メトロゴースト",
+      "メタルハンド",
+      "ドラゴン",
+      "ドラゴン（40周年）",
+      "ダースドラゴン"
     ]
   },
   "items": {
@@ -710,8 +710,8 @@
     "https://amzn.to/4uqGUoh": {
       "name": "キラーマシン2",
       "status": "price",
-      "last_attempt_at": "2026-12-22T08:50:09+09:00",
-      "last_attempt_status": "success",
+      "last_attempt_at": "2026-12-26T05:56:51+09:00",
+      "last_attempt_status": "failed",
       "checked_at": "2026-12-22T08:50:09+09:00",
       "source": "jina_reader",
       "price": 4000
@@ -719,23 +719,23 @@
     "https://amzn.to/3R3WUhz": {
       "name": "キラーマジンガ",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-22T08:50:19+09:00",
-      "last_attempt_status": "failed",
-      "checked_at": "2026-11-14T02:38:38+09:00",
-      "source": "jina_reader"
+      "last_attempt_at": "2026-12-26T05:56:58+09:00",
+      "last_attempt_status": "success",
+      "checked_at": "2026-12-26T05:56:58+09:00",
+      "source": "amazon_html"
     },
     "https://amzn.to/4uyjWMi": {
       "name": "ゴースト",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-22T08:50:30+09:00",
+      "last_attempt_at": "2026-12-26T05:57:01+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-22T08:50:30+09:00",
-      "source": "jina_reader"
+      "checked_at": "2026-12-26T05:57:01+09:00",
+      "source": "amazon_html"
     },
     "https://amzn.to/4wb1RoU": {
       "name": "メトロゴースト",
       "status": "price",
-      "last_attempt_at": "2026-12-22T08:50:41+09:00",
+      "last_attempt_at": "2026-12-26T05:57:05+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-11-28T11:11:55+09:00",
       "source": "jina_reader",
@@ -744,21 +744,21 @@
     "https://amzn.to/4d7nDkS": {
       "name": "メタルハンド",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-22T08:50:50+09:00",
+      "last_attempt_at": "2026-12-26T05:57:11+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-22T08:50:50+09:00",
-      "source": "jina_reader"
+      "checked_at": "2026-12-26T05:57:11+09:00",
+      "source": "amazon_html"
     },
     "https://amzn.to/4tPUHop": {
       "name": "ドラゴン",
       "status": "unknown",
-      "last_attempt_at": "2026-12-22T08:50:59+09:00",
+      "last_attempt_at": "2026-12-26T05:57:15+09:00",
       "last_attempt_status": "failed"
     },
     "https://amzn.to/4sP0f1g": {
       "name": "ドラゴン（40周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-22T08:51:10+09:00",
+      "last_attempt_at": "2026-12-26T05:57:21+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-11-09T11:36:06+09:00",
       "source": "jina_reader",
@@ -767,10 +767,10 @@
     "https://amzn.to/4cQktmH": {
       "name": "ダースドラゴン",
       "status": "unavailable",
-      "last_attempt_at": "2026-12-22T08:51:20+09:00",
+      "last_attempt_at": "2026-12-26T05:57:27+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-22T08:51:20+09:00",
-      "source": "jina_reader"
+      "checked_at": "2026-12-26T05:57:27+09:00",
+      "source": "amazon_html"
     },
     "https://amzn.to/4tUyztl": {
       "name": "キースドラゴン",
