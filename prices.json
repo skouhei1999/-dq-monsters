@@ -1,20 +1,20 @@
 {
   "_meta": {
-    "next_index": 104,
+    "next_index": 112,
     "total": 128,
     "batch_size": 8,
     "cycle": 146,
-    "last_run": "2026-12-26T10:00:40+09:00",
-    "last_batch_start": 96,
+    "last_run": "2026-12-26T16:10:05+09:00",
+    "last_batch_start": 104,
     "last_batch_names": [
-      "キースドラゴン",
-      "スカイドラゴン",
-      "スノードラゴン",
-      "しんりゅう",
-      "やまたのおろち",
-      "キングヒドラ",
-      "グレイトドラゴン",
-      "ブラックドラゴン"
+      "バトルレックス",
+      "アックスドラゴン",
+      "りゅうおう",
+      "りゅうおう（40周年）",
+      "竜王（40周年）",
+      "ハーゴン",
+      "シドー（緑）",
+      "カンダタ"
     ]
   },
   "items": {
@@ -841,16 +841,17 @@
     },
     "https://amzn.to/4tKC19I": {
       "name": "バトルレックス",
-      "status": "unavailable",
-      "last_attempt_at": "2026-12-22T20:58:36+09:00",
+      "status": "price",
+      "last_attempt_at": "2026-12-26T16:08:28+09:00",
       "last_attempt_status": "success",
-      "checked_at": "2026-12-22T20:58:36+09:00",
-      "source": "jina_reader"
+      "checked_at": "2026-12-26T16:08:28+09:00",
+      "source": "jina_reader",
+      "price": 5500
     },
     "https://amzn.to/42f4EzU": {
       "name": "アックスドラゴン",
       "status": "price",
-      "last_attempt_at": "2026-12-22T20:58:46+09:00",
+      "last_attempt_at": "2026-12-26T16:08:38+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-10-10T06:40:04+09:00",
       "source": "amazon_html",
@@ -859,7 +860,7 @@
     "https://amzn.to/4eZgPYX": {
       "name": "りゅうおう",
       "status": "price",
-      "last_attempt_at": "2026-12-22T20:58:58+09:00",
+      "last_attempt_at": "2026-12-26T16:08:59+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-10-18T22:16:53+09:00",
       "source": "jina_reader",
@@ -868,7 +869,7 @@
     "https://amzn.to/48FFn5m": {
       "name": "りゅうおう（40周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-22T20:59:06+09:00",
+      "last_attempt_at": "2026-12-26T16:09:09+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-12-06T09:06:00+09:00",
       "source": "amazon_html",
@@ -877,7 +878,7 @@
     "https://amzn.to/488HSgu": {
       "name": "竜王（40周年）",
       "status": "price",
-      "last_attempt_at": "2026-12-22T20:59:15+09:00",
+      "last_attempt_at": "2026-12-26T16:09:25+09:00",
       "last_attempt_status": "failed",
       "checked_at": "2026-10-16T15:15:16+09:00",
       "source": "amazon_html",
@@ -887,21 +888,21 @@
       "name": "ハーゴン",
       "status": "unavailable",
       "checked_at": "2026-10-26T13:31:51+09:00",
-      "last_attempt_at": "2026-12-22T20:59:26+09:00",
+      "last_attempt_at": "2026-12-26T16:09:35+09:00",
       "last_attempt_status": "failed",
       "source": "jina_reader"
     },
     "https://amzn.to/4wbessm": {
       "name": "シドー（緑）",
       "status": "unknown",
-      "last_attempt_at": "2026-12-22T20:59:36+09:00",
+      "last_attempt_at": "2026-12-26T16:09:46+09:00",
       "last_attempt_status": "failed"
     },
     "https://amzn.to/4n89CYR": {
       "name": "カンダタ",
       "status": "unavailable",
       "checked_at": "2026-09-07T22:00:44+09:00",
-      "last_attempt_at": "2026-12-22T20:59:45+09:00",
+      "last_attempt_at": "2026-12-26T16:09:56+09:00",
       "last_attempt_status": "failed",
       "source": "amazon_html"
     },
